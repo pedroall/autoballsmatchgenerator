@@ -1,0 +1,10 @@
+{
+  "name": "autoballsmatchgenerator",
+  "version": "0.0.1",
+  "description": "A simple program that generates auto balls matches for 1v1's",
+  "main": "serve.js",
+  "repository": "https://github.com/pedroall/autoballsmatchgenerator",
+  "author": "pedroall <cttpedroall@gmail.com>",
+  "license": "MIT",
+  "private": false
+}
